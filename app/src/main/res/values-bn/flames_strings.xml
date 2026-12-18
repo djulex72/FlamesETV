@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">এই ট্রেলারটি Flames eTV-তে চালানো যাবে না</string>
     <string name="settings_proxy_description">Flames eTV-এর সব ট্রাফিক ও প্লেব্যাক একটি HTTP প্রক্সির মাধ্যমে পাঠান।</string>
     <string name="settings_metadata_clear_advanced_message">আপনার TMDB API কী এবং আপনার সার্ভারের ঠিকানা এই ডিভাইস থেকে মুছে ফেলা হবে, এবং Flames eTV দৈনিক ভাগসহ অন্তর্নির্মিত শেয়ার্ড পরিষেবায় ফিরে যাবে।</string>
-    <string name="settings_metadata_fair_share">অন্তর্নির্মিত মেটাডেটা পরিষেবাটি Flames eTV ব্যবহারকারী সবাই ভাগ করে নেন, তাই প্রতিটি ডিভাইস প্রতিদিন নিজের ভাগ পায়। ভাগ শেষ হয়ে গেলে পোস্টার ও বিবরণ আবার ভরা পর্যন্ত থেমে থাকে — আপনার নিজের প্লেলিস্টের তথ্য স্বাভাবিকভাবেই চলতে থাকে। নিজের TMDB API কী বা সার্ভার যোগ করলে এই সীমা উঠে যায়: এটি বিনামূল্যে, আর ব্যক্তিগত কী-তে কার্যত কোনো সীমা নেই।</string>
     <string name="settings_ffmpeg_audio_description">চালু: যে শব্দের জন্য ডিভাইসে কোনো ডিকোডার নেই, যেমন DTS, TrueHD বা MP2, ExoPlayer তাও ডিকোড করতে পারে। ডিভাইসের নিজস্ব ডিকোডারই আগে ব্যবহার হয়। বন্ধ: ExoPlayer শুধু ডিভাইসের ডিকোডার ব্যবহার করে। mpv সবসময় FFmpeg দিয়ে ডিকোড করে। এটি বদলালে Flames eTV রিস্টার্ট হয়।</string>
     <string name="settings_ffmpeg_audio_restart_message">Flames eTV রিস্টার্ট হওয়ার পর অডিও ডিকোডার বদলাবে।</string>
     <string name="settings_app_startup_description">Flames eTV চালু হলে কী খুলবে</string>

@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Tego zwiastuna nie można odtworzyć w Flames eTV</string>
     <string name="settings_proxy_description">Przesyłaj cały ruch Flames eTV i odtwarzanie przez serwer proxy HTTP.</string>
     <string name="settings_metadata_clear_advanced_message">Twój klucz API TMDB i adres własnego serwera zostaną usunięte z tego urządzenia, a Flames eTV wróci do wbudowanej usługi współdzielonej z jej dziennym przydziałem.</string>
-    <string name="settings_metadata_fair_share">Wbudowana usługa metadanych jest współdzielona przez wszystkich użytkowników Flames eTV, więc każde urządzenie otrzymuje każdego dnia własny przydział. Po jego wyczerpaniu plakaty i opisy zostają wstrzymane do czasu odnowienia — informacje z Twojej własnej playlisty działają normalnie. Dodanie własnego klucza API TMDB lub serwera usuwa ten limit: jest bezpłatny, a klucz osobisty praktycznie nie ma limitu.</string>
     <string name="settings_ffmpeg_audio_description">Włączone: ExoPlayer może też dekodować dźwięk, dla którego urządzenie nie ma dekodera, np. DTS, TrueHD lub MP2. Własne dekodery urządzenia nadal mają pierwszeństwo. Wyłączone: ExoPlayer używa tylko dekoderów urządzenia. mpv zawsze dekoduje przez FFmpeg. Zmiana uruchamia Flames eTV ponownie.</string>
     <string name="settings_ffmpeg_audio_restart_message">Dekoder dźwięku zmieni się po ponownym uruchomieniu Flames eTV.</string>
     <string name="settings_app_startup_description">Ekran otwierany przy uruchamianiu Flames eTV</string>

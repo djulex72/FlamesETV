@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Den här trailern kan inte spelas i Flames eTV</string>
     <string name="settings_proxy_description">Skicka all trafik och uppspelning från Flames eTV via en HTTP-proxy.</string>
     <string name="settings_metadata_clear_advanced_message">Din TMDB API-nyckel och adressen till din egen server tas bort från den här enheten, och Flames eTV går tillbaka till den inbyggda delade tjänsten med dess dagliga andel.</string>
-    <string name="settings_metadata_fair_share">Den inbyggda metadatatjänsten delas av alla som använder Flames eTV, så varje enhet får sin egen andel varje dag. Om du gör slut på din andel pausas omslag och beskrivningar tills den fylls på igen — informationen från din egen spellista fungerar som vanligt. Att lägga till en egen TMDB API-nyckel eller server tar bort gränsen: det är gratis, och en personlig nyckel har praktiskt taget ingen gräns.</string>
     <string name="settings_ffmpeg_audio_description">På: ExoPlayer kan även avkoda ljud som enheten saknar avkodare för, till exempel DTS, TrueHD eller MP2. Enhetens egna avkodare går fortfarande först. Av: ExoPlayer använder bara enhetens avkodare. mpv avkodar alltid med FFmpeg. En ändring startar om Flames eTV.</string>
     <string name="settings_ffmpeg_audio_restart_message">Ljudavkodaren byts när Flames eTV har startats om.</string>
     <string name="settings_app_startup_description">Vad Flames eTV öppnar vid start</string>

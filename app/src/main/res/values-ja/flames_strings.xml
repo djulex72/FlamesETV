@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">この予告編は Flames eTV では再生できません</string>
     <string name="settings_proxy_description">Flames eTVのすべての通信と再生をHTTPプロキシ経由で行います。</string>
     <string name="settings_metadata_clear_advanced_message">TMDB APIキーと独自サーバーのアドレスがこの端末から削除され、Flames eTVは1日の利用枠がある内蔵の共有サービスに戻ります。</string>
-    <string name="settings_metadata_fair_share">内蔵のメタデータサービスはFlames eTVを使うすべてのユーザーで共有しているため、各デバイスには1日ごとの利用枠があります。枠を使い切ると、ポスターと説明は回復するまで一時停止します。お使いのプレイリスト自身の情報はこれまでどおり表示されます。独自のTMDB APIキーまたはサーバーを追加すると、この制限はなくなります。無料で、個人キーには実質的に制限がありません。</string>
     <string name="settings_ffmpeg_audio_description">オン：ExoPlayer は、デバイスにデコーダーがない音声（DTS、TrueHD、MP2 など）もデコードできます。デバイス自身のデコーダーが引き続き優先されます。オフ：ExoPlayer はデバイスのデコーダーだけを使います。mpv は常に FFmpeg でデコードします。変更すると Flames eTV が再起動します。</string>
     <string name="settings_ffmpeg_audio_restart_message">音声デコーダーは Flames eTV の再起動後に切り替わります。</string>
     <string name="settings_app_startup_description">Flames eTVの起動時に開く画面</string>

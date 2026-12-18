@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Tento trailer nelze v Flames eTV přehrát</string>
     <string name="settings_proxy_description">Odesílat veškerý provoz Flames eTV i přehrávání přes HTTP proxy.</string>
     <string name="settings_metadata_clear_advanced_message">Váš klíč API TMDB a adresa vlastního serveru budou z tohoto zařízení smazány a Flames eTV se vrátí k vestavěné sdílené službě s jejím denním podílem.</string>
-    <string name="settings_metadata_fair_share">Vestavěnou službu metadat sdílejí všichni uživatelé Flames eTV, takže každé zařízení dostává každý den vlastní podíl. Pokud svůj podíl vyčerpáte, plakáty a popisy se pozastaví, dokud se podíl neobnoví — informace z vaší vlastní playlistu fungují dál normálně. Přidání vlastního klíče API TMDB nebo serveru toto omezení odstraní: je zdarma a osobní klíč prakticky žádný limit nemá.</string>
     <string name="settings_ffmpeg_audio_description">Zapnuto: ExoPlayer umí dekódovat i zvuk, pro který zařízení nemá dekodér, například DTS, TrueHD nebo MP2. Vlastní dekodéry zařízení mají stále přednost. Vypnuto: ExoPlayer používá jen dekodéry zařízení. mpv vždy dekóduje pomocí FFmpeg. Změna restartuje Flames eTV.</string>
     <string name="settings_ffmpeg_audio_restart_message">Zvukový dekodér se změní po restartu Flames eTV.</string>
     <string name="settings_app_startup_description">Co Flames eTV otevře při spuštění</string>

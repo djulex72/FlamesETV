@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Этот трейлер нельзя воспроизвести в Flames eTV</string>
     <string name="settings_proxy_description">Направлять весь трафик Flames eTV и воспроизведение через HTTP-прокси.</string>
     <string name="settings_metadata_clear_advanced_message">Ваш ключ API TMDB и адрес вашего сервера будут удалены с этого устройства, а Flames eTV вернётся к встроенному общему сервису с его дневной долей.</string>
-    <string name="settings_metadata_fair_share">Встроенный сервис метаданных используется всеми пользователями Flames eTV, поэтому каждое устройство получает собственную дневную долю. Если вы израсходуете свою долю, постеры и описания приостановятся до её обновления — информация из вашего собственного плейлиста продолжит работать как обычно. Собственный ключ API TMDB или сервер снимает это ограничение: он бесплатный, а у личного ключа практически нет лимита.</string>
     <string name="settings_ffmpeg_audio_description">Вкл.: ExoPlayer может декодировать и звук, для которого на устройстве нет декодера, например DTS, TrueHD или MP2. Собственные декодеры устройства по-прежнему имеют приоритет. Выкл.: ExoPlayer использует только декодеры устройства. mpv всегда декодирует через FFmpeg. При изменении Flames eTV перезапустится.</string>
     <string name="settings_ffmpeg_audio_restart_message">Аудиодекодер сменится после перезапуска Flames eTV.</string>
     <string name="settings_app_startup_description">Какой экран Flames eTV открывает при запуске</string>

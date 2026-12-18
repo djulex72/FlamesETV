@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">此预告片无法在 Flames eTV 中播放</string>
     <string name="settings_proxy_description">通过 HTTP 代理传输 Flames eTV 的所有流量和播放数据。</string>
     <string name="settings_metadata_clear_advanced_message">你的 TMDB API 密钥和自有服务器地址将从此设备删除，Flames eTV 将回到带有每日额度的内置共享服务。</string>
-    <string name="settings_metadata_fair_share">内置元数据服务由所有 Flames eTV 用户共享，因此每台设备每天都有自己的额度。用完额度后，海报和简介会暂停显示，直到额度恢复；播放列表自带的信息不受影响。添加你自己的 TMDB API 密钥或服务器即可取消此限制：它是免费的，而且个人密钥几乎没有限制。</string>
     <string name="settings_ffmpeg_audio_description">开启：ExoPlayer 还能解码设备没有解码器的音频，例如 DTS、TrueHD 或 MP2。设备自带的解码器仍然优先。关闭：ExoPlayer 只使用设备的解码器。mpv 始终使用 FFmpeg 解码。更改后 Flames eTV 将重启。</string>
     <string name="settings_ffmpeg_audio_restart_message">音频解码器将在 Flames eTV 重启后切换。</string>
     <string name="settings_app_startup_description">Flames eTV 启动时打开的内容</string>

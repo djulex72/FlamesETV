@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Bu fragman Flames eTV’de oynatılamıyor</string>
     <string name="settings_proxy_description">Tüm Flames eTV trafiğini ve oynatmayı bir HTTP proxy üzerinden gönderin.</string>
     <string name="settings_metadata_clear_advanced_message">TMDB API anahtarınız ve kendi sunucu adresiniz bu cihazdan silinecek ve Flames eTV, günlük payı olan yerleşik paylaşılan hizmete geri dönecek.</string>
-    <string name="settings_metadata_fair_share">Yerleşik meta veri hizmeti Flames eTV kullanan herkes tarafından paylaşılır; bu nedenle her cihaz her gün kendi payını alır. Payınızı tüketirseniz posterler ve açıklamalar yenilenene kadar duraklar — kendi oynatma listenizdeki bilgiler normal şekilde çalışmaya devam eder. Kendi TMDB API anahtarınızı veya sunucunuzu eklemek bu sınırı kaldırır: ücretsizdir ve kişisel bir anahtarın neredeyse hiç sınırı yoktur.</string>
     <string name="settings_ffmpeg_audio_description">Açık: ExoPlayer, cihazın kod çözücüsü olmayan sesleri de (ör. DTS, TrueHD veya MP2) çözebilir. Cihazın kendi kod çözücüleri yine önceliklidir. Kapalı: ExoPlayer yalnızca cihazın kod çözücülerini kullanır. mpv her zaman FFmpeg ile çözer. Değiştirmek Flames eTV uygulamasını yeniden başlatır.</string>
     <string name="settings_ffmpeg_audio_restart_message">Ses kod çözücüsü Flames eTV yeniden başladıktan sonra değişir.</string>
     <string name="settings_app_startup_description">Flames eTV başlatıldığında açılacak bölüm</string>

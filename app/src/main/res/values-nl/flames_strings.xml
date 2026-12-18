@@ -16,7 +16,6 @@
     <string name="player_trailer_blocked_title">Deze trailer kan niet in Flames eTV worden afgespeeld</string>
     <string name="settings_proxy_description">Stuur al het verkeer en afspelen van Flames eTV via een HTTP-proxy.</string>
     <string name="settings_metadata_clear_advanced_message">Je TMDB-API-sleutel en het adres van je eigen server worden van dit apparaat verwijderd, en Flames eTV keert terug naar de ingebouwde gedeelde dienst met het dagelijkse deel.</string>
-    <string name="settings_metadata_fair_share">De ingebouwde metadatadienst wordt gedeeld door iedereen die Flames eTV gebruikt, dus elk apparaat krijgt elke dag zijn eigen deel. Als je jouw deel opmaakt, pauzeren posters en beschrijvingen tot het weer wordt aangevuld — de informatie uit je eigen afspeellijst blijft gewoon werken. Je eigen TMDB-API-sleutel of server toevoegen heft de limiet op: het is gratis en een persoonlijke sleutel heeft praktisch geen limiet.</string>
     <string name="settings_ffmpeg_audio_description">Aan: ExoPlayer kan ook geluid decoderen waarvoor het apparaat geen decoder heeft, zoals DTS, TrueHD of MP2. De eigen decoders van het apparaat gaan nog steeds voor. Uit: ExoPlayer gebruikt alleen de decoders van het apparaat. mpv decodeert altijd met FFmpeg. Wijzigen herstart Flames eTV.</string>
     <string name="settings_ffmpeg_audio_restart_message">De audiodecoder wisselt nadat Flames eTV opnieuw is gestart.</string>
     <string name="settings_app_startup_description">Wat Flames eTV opent wanneer de app start</string>
