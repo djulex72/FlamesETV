@@ -374,9 +374,9 @@
     "endonym": "Hrvatski",
     "script": "Latn",
     "rtl": false,
-    "tier": 2,
-    "packaged": false,
-    "pickerVisible": false
+    "tier": 1,
+    "packaged": true,
+    "pickerVisible": true
   },
   {
     "id": "et",
@@ -534,17 +534,17 @@
   },
   {
     "id": "sr",
-    "languageTag": "sr",
-    "resourceQualifier": "sr",
-    "resourceDirectory": "values-sr",
-    "weblateCode": "sr",
-    "englishName": "Serbian (Cyrillic)",
-    "endonym": "Српски",
-    "script": "Cyrl",
+    "languageTag": "sr-Latn",
+    "resourceQualifier": "b+sr+Latn",
+    "resourceDirectory": "values-b+sr+Latn",
+    "weblateCode": "sr_Latn",
+    "englishName": "Serbian (Latin)",
+    "endonym": "Srpski (latinica)",
+    "script": "Latn",
     "rtl": false,
-    "tier": 2,
-    "packaged": false,
-    "pickerVisible": false
+    "tier": 1,
+    "packaged": true,
+    "pickerVisible": true
   },
   {
     "id": "sk",

@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Kies een Flames eTV-back-upbestand (.own of een ouder .json-bestand) en druk op Verzenden. Het wordt naar de tv overgebracht — pak de afstandsbediening en kies daar wat je wilt herstellen.</string>
     <string name="companion_image_page_title">Flames eTV — Achtergrondafbeelding</string>
     <string name="companion_download_page_title">Flames eTV — Back-up downloaden</string>
-    <string name="companion_download_description">Je tv heeft een Flames eTV-back-upbestand voorbereid. Tik op de knop om het op dit apparaat op te slaan (owntv-backup.own). Bewaar het op een veilige plek — je kunt je gegevens er later mee herstellen.</string>
+    <string name="companion_download_description">Je tv heeft een Flames eTV-back-upbestand voorbereid. Tik op de knop om het op dit apparaat op te slaan (flames-backup.own). Bewaar het op een veilige plek — je kunt je gegevens er later mee herstellen.</string>
     <string name="local_sync_browser_title">Flames eTV lokaal synchroniseren</string>
     <string name="local_sync_browser_body">Dit adres is bedoeld voor de Flames eTV-app op je andere apparaat. Open daar Lokaal synchroniseren en kies dit apparaat uit de lijst.</string>
     <string name="setup_welcome_title">Welkom bij Flames eTV</string>
     <string name="setup_line_app_icon">Hoe Flames eTV op het startscherm van de tv verschijnt</string>
     <string name="setup_line_app_icon_mobile">Hoe Flames eTV op je startscherm verschijnt</string>
+    <string name="flames_clear_list">Lijst wissen</string>
 </resources>

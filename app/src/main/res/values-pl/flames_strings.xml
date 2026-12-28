@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Wybierz plik kopii zapasowej Flames eTV (.own lub starszy .json) i naciśnij Wyślij. Zostanie przesłany do telewizora — weź pilot i wybierz tam elementy, które chcesz przywrócić.</string>
     <string name="companion_image_page_title">Flames eTV — obraz tła</string>
     <string name="companion_download_page_title">Flames eTV — pobierz kopię zapasową</string>
-    <string name="companion_download_description">Telewizor przygotował plik kopii zapasowej Flames eTV. Dotknij przycisku, aby zapisać go na tym urządzeniu (owntv-backup.own). Przechowuj go w bezpiecznym miejscu — później możesz z niego przywrócić dane.</string>
+    <string name="companion_download_description">Telewizor przygotował plik kopii zapasowej Flames eTV. Dotknij przycisku, aby zapisać go na tym urządzeniu (flames-backup.own). Przechowuj go w bezpiecznym miejscu — później możesz z niego przywrócić dane.</string>
     <string name="local_sync_browser_title">Synchronizacja lokalna Flames eTV</string>
     <string name="local_sync_browser_body">Ten adres jest dla aplikacji Flames eTV na drugim urządzeniu. Otwórz tam Synchronizację lokalną i wybierz to urządzenie z listy.</string>
     <string name="setup_welcome_title">Witamy w Flames eTV</string>
     <string name="setup_line_app_icon">Jak Flames eTV wygląda na ekranie głównym telewizora</string>
     <string name="setup_line_app_icon_mobile">Jak Flames eTV wygląda na Twoim ekranie głównym</string>
+    <string name="flames_clear_list">Wyczyść listę</string>
 </resources>

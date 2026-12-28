@@ -2,17 +2,29 @@ package tv.own.owntv.features.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import tv.own.owntv.core.backup.BackupManager
 import java.io.File
 
 /** Drives Backup & Restore (selective export/import to a JSON file). */
 enum class DoneKind { EXPORTED, RESTORED }
 enum class BackupError { EXPORT, READ, IMPORT }
+
+/** The name every backup gets once core has written it. */
+private const val FLAMES_BACKUP_NAME = "flames-backup.own"
+
+/** Core remembers the last backup under the name it wrote; if that file was renamed, this is where it is now. */
+internal fun currentBackupPath(path: String): String {
+    if (path.isBlank() || File(path).exists()) return path
+    val renamed = File(File(path).parentFile, FLAMES_BACKUP_NAME)
+    return if (renamed.exists()) renamed.path else path
+}
 
 class BackupViewModel(
     private val backup: BackupManager,
@@ -41,7 +53,7 @@ class BackupViewModel(
             _state.value = State.Working
             backup.export(companion.backupExportDir, sections, backupPassword, profileIds).fold(
                 onSuccess = { path ->
-                    companion.startForBackupDownload(tv.own.owntv.core.companion.CompanionLink.DEFAULT_PORT, File(path))
+                    companion.startForBackupDownload(tv.own.owntv.core.companion.CompanionLink.DEFAULT_PORT, File(withFlamesName(path)))
                     _state.value = State.Idle
                 },
                 onFailure = { _state.value = State.Error(BackupError.EXPORT) },
@@ -146,6 +158,17 @@ class BackupViewModel(
     val restoredIcon: StateFlow<tv.own.owntv.core.brand.AppIcon?> = _restoredIcon.asStateFlow()
     fun clearRestoredIcon() { _restoredIcon.value = null }
 
+    /**
+     * Core always writes `owntv-backup.own`; give the finished file this app's name, replacing the
+     * previous one as core does. If that fails the backup is still good, so it keeps core's name.
+     * Restore goes by the `.own` extension, so older backups keep working.
+     */
+    private suspend fun withFlamesName(path: String): String = withContext(Dispatchers.IO) {
+        val from = File(path)
+        val to = File(from.parentFile, FLAMES_BACKUP_NAME)
+        if (runCatching { from.renameTo(to) }.getOrDefault(false)) to.path else path
+    }
+
     /** Export with an optional backup passphrase (blank/null = omit secret password fields).
      *  [profileIds] are the PIN-authorized profiles from the picker step. */
     fun export(folder: File, sections: Set<BackupManager.Section>, backupPassword: String?, profileIds: Set<Long>) {
@@ -153,7 +176,7 @@ class BackupViewModel(
             _state.value = State.Working
             backup.export(folder, sections, backupPassword, profileIds).fold(
                 onSuccess = {
-                    _state.value = State.Done(DoneKind.EXPORTED, path = it, passwordsOmitted = backupPassword.isNullOrBlank())
+                    _state.value = State.Done(DoneKind.EXPORTED, path = withFlamesName(it), passwordsOmitted = backupPassword.isNullOrBlank())
                 },
                 onFailure = { _state.value = State.Error(BackupError.EXPORT) },
             )

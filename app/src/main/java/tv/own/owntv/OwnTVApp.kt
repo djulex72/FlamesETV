@@ -64,6 +64,7 @@ class OwnTVApp : Application(), SingletonImageLoader.Factory, androidx.work.Conf
      * every Locale.getDefault() reader still depend on it.
      */
     override fun attachBaseContext(base: Context) {
+        tv.own.owntv.core.i18n.FlamesLocales.install() // before the first read: the store drops tags it does not know
         val tag = tv.own.owntv.core.i18n.LocaleStore.from(base).readBlocking()
         tv.own.owntv.core.i18n.AppLocale.applyGlobally(tag)
         super.attachBaseContext(tv.own.owntv.core.i18n.AppLocale.wrap(base, tag))

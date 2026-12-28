@@ -48,10 +48,12 @@ import tv.own.owntv.features.home.relativeLastWatchedLabel
 import tv.own.owntv.features.live.LiveStageRow
 import tv.own.owntv.core.live.ProviderTags
 import tv.own.owntv.features.settings.SettingsViewModel
+import tv.own.owntv.ui.components.OwnTVIcon
 import tv.own.owntv.ui.components.chNavPaging
 import tv.own.owntv.ui.components.jumpLazyListTo
 import tv.own.owntv.ui.stage.PlaylistMark
 import tv.own.owntv.ui.stage.StageKeyHints
+import tv.own.owntv.ui.stage.StageTool
 import tv.own.owntv.ui.stage.stageGlass
 import tv.own.owntv.ui.stage.stageSelectedBar
 import tv.own.owntv.ui.theme.StageColors
@@ -88,6 +90,8 @@ fun ChannelListOverlay(
     /** History only: channel id → when it was last watched, shown at the row's end. */
     watchedAt: Map<Long, Long>? = null,
     onOpenCategories: (() -> Unit)? = null,
+    /** History only: empties the list, from the small button in the heading. */
+    onClear: (() -> Unit)? = null,
 ) {
     val history = watchedAt != null
     val playingIndex = remember(channels, currentId) { channels.indexOfFirst { it.id == currentId } }
@@ -122,6 +126,7 @@ fun ChannelListOverlay(
             title = title,
             showNumbers = showNumbers,
             watchedAt = watchedAt,
+            onClear = onClear,
             outward = if (alignEnd) HorizontalDirection.END else HorizontalDirection.START,
             // Pushing outward from the Start panel opens categories when they are wired; pushing outward
             // from the End panel closes it. Back always closes.
@@ -168,6 +173,7 @@ internal fun ChannelListPanel(
     focusTarget: FocusRequester = remember { FocusRequester() },
     autoFocus: Boolean = true,
     onFocusChannel: (ChannelEntity) -> Unit = {},
+    onClear: (() -> Unit)? = null,
 ) {
     val layoutDirection = LocalLayoutDirection.current
     val history = watchedAt != null
@@ -220,7 +226,12 @@ internal fun ChannelListPanel(
                     style = stageText(18, 500), color = StageColors.Muted, maxLines = 1, overflow = TextOverflow.Ellipsis,
                 )
             }
-            Text(stringResource(R.string.common_nav_live_tv), style = stageText(17, 400), color = StageColors.Muted, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            if (onClear != null) {
+                // Up from the first row lands here.
+                StageTool(stringResource(R.string.flames_clear_list), onClick = onClear, icon = OwnTVIcon.TRASH, boxed = true, danger = true)
+            } else {
+                Text(stringResource(R.string.common_nav_live_tv), style = stageText(17, 400), color = StageColors.Muted, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            }
         }
         val playing = channels.getOrNull(playingIndex)
         val subLine = when {

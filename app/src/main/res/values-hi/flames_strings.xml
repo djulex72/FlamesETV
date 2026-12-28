@@ -70,4 +70,5 @@
     <string name="setup_welcome_title">Flames eTV में आपका स्वागत है</string>
     <string name="setup_line_app_icon">टीवी की होम स्क्रीन पर Flames eTV कैसा दिखता है</string>
     <string name="setup_line_app_icon_mobile">आपकी होम स्क्रीन पर Flames eTV कैसा दिखता है</string>
+    <string name="flames_clear_list">सूची साफ़ करें</string>
 </resources>

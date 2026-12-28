@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Choose an Flames eTV backup file (.own, or an older .json) and press Send. It is transferred to the TV \u2014 pick up the remote and choose what to restore there.</string>
     <string name="companion_image_page_title">Flames eTV \u2014 Background image</string>
     <string name="companion_download_page_title">Flames eTV \u2014 Download backup</string>
-    <string name="companion_download_description">Your TV has prepared an Flames eTV backup file. Tap the button to save it to this device (owntv-backup.own). Keep it somewhere safe \u2014 you can restore from it later.</string>
+    <string name="companion_download_description">Your TV has prepared an Flames eTV backup file. Tap the button to save it to this device (flames-backup.own). Keep it somewhere safe \u2014 you can restore from it later.</string>
     <string name="local_sync_browser_title">Flames eTV local sync</string>
     <string name="local_sync_browser_body">This address is for the Flames eTV app on your other device. Open Local sync there and pick this device from the list.</string>
     <string name="setup_welcome_title">Welcome to Flames eTV</string>
     <string name="setup_line_app_icon">How Flames eTV appears on the TV’s home screen</string>
     <string name="setup_line_app_icon_mobile">How Flames eTV appears on your home screen</string>
+    <string name="flames_clear_list">Clear list</string>
 </resources>

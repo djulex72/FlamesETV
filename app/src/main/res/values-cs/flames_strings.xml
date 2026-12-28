@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Vyberte soubor zálohy Flames eTV (.own nebo starší .json) a stiskněte Odeslat. Přenese se do televizoru — vezměte dálkový ovladač a vyberte tam, co chcete obnovit.</string>
     <string name="companion_image_page_title">Flames eTV — Obrázek na pozadí</string>
     <string name="companion_download_page_title">Flames eTV — Stáhnout zálohu</string>
-    <string name="companion_download_description">Televizor připravil soubor zálohy Flames eTV. Klepnutím na tlačítko jej uložte do tohoto zařízení (owntv-backup.own). Uchovávejte jej na bezpečném místě — později z něj můžete provést obnovení.</string>
+    <string name="companion_download_description">Televizor připravil soubor zálohy Flames eTV. Klepnutím na tlačítko jej uložte do tohoto zařízení (flames-backup.own). Uchovávejte jej na bezpečném místě — později z něj můžete provést obnovení.</string>
     <string name="local_sync_browser_title">Místní synchronizace Flames eTV</string>
     <string name="local_sync_browser_body">Tato adresa je určená pro aplikaci Flames eTV na druhém zařízení. Otevřete tam Místní synchronizaci a vyberte ze seznamu toto zařízení.</string>
     <string name="setup_welcome_title">Vítejte v Flames eTV</string>
     <string name="setup_line_app_icon">Jak se Flames eTV zobrazí na domovské obrazovce televize</string>
     <string name="setup_line_app_icon_mobile">Jak se Flames eTV zobrazí na vaší domovské obrazovce</string>
+    <string name="flames_clear_list">Vymazat seznam</string>
 </resources>

@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Flames eTV 백업 파일(.own 또는 이전 형식의 .json)을 선택하고 보내기를 누르세요. 파일이 TV로 전송되면 리모컨을 들고 TV에서 복원할 항목을 선택하세요.</string>
     <string name="companion_image_page_title">Flames eTV — 배경 이미지</string>
     <string name="companion_download_page_title">Flames eTV — 백업 다운로드</string>
-    <string name="companion_download_description">TV에서 Flames eTV 백업 파일을 준비했습니다. 버튼을 눌러 이 기기에 저장하세요(owntv-backup.own). 안전한 곳에 보관하세요. 나중에 이 파일로 복원할 수 있습니다.</string>
+    <string name="companion_download_description">TV에서 Flames eTV 백업 파일을 준비했습니다. 버튼을 눌러 이 기기에 저장하세요(flames-backup.own). 안전한 곳에 보관하세요. 나중에 이 파일로 복원할 수 있습니다.</string>
     <string name="local_sync_browser_title">Flames eTV 로컬 동기화</string>
     <string name="local_sync_browser_body">이 주소는 다른 기기의 Flames eTV 앱을 위한 것입니다. 그쪽에서 로컬 동기화를 열고 목록에서 이 기기를 선택하세요.</string>
     <string name="setup_welcome_title">Flames eTV에 오신 것을 환영합니다</string>
     <string name="setup_line_app_icon">TV 홈 화면에서 Flames eTV가 표시되는 모습</string>
     <string name="setup_line_app_icon_mobile">홈 화면에서 Flames eTV가 표시되는 모습</string>
+    <string name="flames_clear_list">목록 지우기</string>
 </resources>

@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Aukeratu Flames eTV babeskopia-fitxategi bat (.own, edo .json zaharrago bat) eta sakatu Bidali. Telebistara transferitzen da — hartu urrutiko agintea eta aukeratu bertan zer leheneratu.</string>
     <string name="companion_image_page_title">Flames eTV — Atzealdeko irudia</string>
     <string name="companion_download_page_title">Flames eTV — Deskargatu babeskopia</string>
-    <string name="companion_download_description">Zure telebistak Flames eTV babeskopia-fitxategi bat prestatu du. Sakatu botoia gailu honetan gordetzeko (owntv-backup.own). Gorde leku seguru batean — geroago leheneratu dezakezu.</string>
+    <string name="companion_download_description">Zure telebistak Flames eTV babeskopia-fitxategi bat prestatu du. Sakatu botoia gailu honetan gordetzeko (flames-backup.own). Gorde leku seguru batean — geroago leheneratu dezakezu.</string>
     <string name="local_sync_browser_title">Flames eTV tokiko sinkronizazioa</string>
     <string name="local_sync_browser_body">Helbide hau zure beste gailuko Flames eTV aplikaziorako da. Ireki Tokiko sinkronizazioa bertan eta aukeratu gailu hau zerrendatik.</string>
     <string name="setup_welcome_title">Ongi etorri Flames eTVra</string>
     <string name="setup_line_app_icon">Flames eTV nola agertzen den telebistaren hasierako pantailan</string>
     <string name="setup_line_app_icon_mobile">Nola agertzen den Flames eTV hasierako pantailan</string>
+    <string name="flames_clear_list">Garbitu zerrenda</string>
 </resources>

@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Wähle eine Flames eTV-Sicherungsdatei (.own oder eine ältere .json-Datei) aus und drücke auf „Senden“. Sie wird auf den TV übertragen — nimm die Fernbedienung und wähle dort aus, was wiederhergestellt werden soll.</string>
     <string name="companion_image_page_title">Flames eTV — Hintergrundbild</string>
     <string name="companion_download_page_title">Flames eTV — Sicherung herunterladen</string>
-    <string name="companion_download_description">Ihr Fernseher hat eine Flames eTV-Sicherungsdatei vorbereitet. Tippen Sie auf die Schaltfläche, um sie auf diesem Gerät zu speichern (owntv-backup.own). Bewahren Sie sie an einem sicheren Ort auf — Sie können Ihre Daten später daraus wiederherstellen.</string>
+    <string name="companion_download_description">Ihr Fernseher hat eine Flames eTV-Sicherungsdatei vorbereitet. Tippen Sie auf die Schaltfläche, um sie auf diesem Gerät zu speichern (flames-backup.own). Bewahren Sie sie an einem sicheren Ort auf — Sie können Ihre Daten später daraus wiederherstellen.</string>
     <string name="local_sync_browser_title">Flames eTV lokale Synchronisierung</string>
     <string name="local_sync_browser_body">Diese Adresse ist für die Flames eTV-App auf deinem anderen Gerät. Öffne dort die lokale Synchronisierung und wähle dieses Gerät aus der Liste.</string>
     <string name="setup_welcome_title">Willkommen bei Flames eTV</string>
     <string name="setup_line_app_icon">Wie Flames eTV auf dem Startbildschirm des Fernsehers erscheint</string>
     <string name="setup_line_app_icon_mobile">Wie Flames eTV auf deinem Startbildschirm erscheint</string>
+    <string name="flames_clear_list">Liste leeren</string>
 </resources>

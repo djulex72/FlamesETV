@@ -1995,6 +1995,7 @@ fun OwnTVShell(
                         alignEnd = true,
                         onSelect = { liveVm.ensurePlaying(it); showHistoryList = false },
                         onDismiss = { showHistoryList = false },
+                        onClear = { liveVm.clearRecentChannels(); showHistoryList = false },
                         modifier = Modifier.fillMaxSize(),
                     )
                 }

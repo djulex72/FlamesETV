@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Выберите файл резервной копии Flames eTV (.own или более старый .json) и нажмите «Отправить». Он будет передан на телевизор — возьмите пульт ДУ и выберите там, какие данные восстановить.</string>
     <string name="companion_image_page_title">Flames eTV — фоновое изображение</string>
     <string name="companion_download_page_title">Flames eTV — скачать резервную копию</string>
-    <string name="companion_download_description">На вашем телевизоре подготовлен файл резервной копии Flames eTV. Нажмите кнопку, чтобы сохранить его на этом устройстве (owntv-backup.own). Храните его в надёжном месте — позже с его помощью можно выполнить восстановление.</string>
+    <string name="companion_download_description">На вашем телевизоре подготовлен файл резервной копии Flames eTV. Нажмите кнопку, чтобы сохранить его на этом устройстве (flames-backup.own). Храните его в надёжном месте — позже с его помощью можно выполнить восстановление.</string>
     <string name="local_sync_browser_title">Локальная синхронизация Flames eTV</string>
     <string name="local_sync_browser_body">Этот адрес предназначен для приложения Flames eTV на другом устройстве. Откройте там локальную синхронизацию и выберите это устройство из списка.</string>
     <string name="setup_welcome_title">Добро пожаловать в Flames eTV</string>
     <string name="setup_line_app_icon">Как Flames eTV выглядит на главном экране телевизора</string>
     <string name="setup_line_app_icon_mobile">Как Flames eTV выглядит на главном экране</string>
+    <string name="flames_clear_list">Очистить список</string>
 </resources>

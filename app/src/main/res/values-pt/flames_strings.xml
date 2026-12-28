@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Escolha um arquivo de cópia de segurança do Flames eTV (.own ou um .json antigo) e pressione Enviar. Ele será transferido para a TV — pegue o controle remoto e escolha o que deseja restaurar.</string>
     <string name="companion_image_page_title">Flames eTV — Imagem de fundo</string>
     <string name="companion_download_page_title">Flames eTV — Baixar cópia de segurança</string>
-    <string name="companion_download_description">Sua TV preparou um arquivo de cópia de segurança do Flames eTV. Toque no botão para salvá-lo neste dispositivo (owntv-backup.own). Guarde-o em um local seguro — você poderá usá-lo para fazer uma restauração mais tarde.</string>
+    <string name="companion_download_description">Sua TV preparou um arquivo de cópia de segurança do Flames eTV. Toque no botão para salvá-lo neste dispositivo (flames-backup.own). Guarde-o em um local seguro — você poderá usá-lo para fazer uma restauração mais tarde.</string>
     <string name="local_sync_browser_title">Sincronização local do Flames eTV</string>
     <string name="local_sync_browser_body">Este endereço é para o app Flames eTV no seu outro dispositivo. Abra a Sincronização local lá e escolha este dispositivo na lista.</string>
     <string name="setup_welcome_title">Boas-vindas ao Flames eTV</string>
     <string name="setup_line_app_icon">Como o Flames eTV aparece na tela inicial da TV</string>
     <string name="setup_line_app_icon_mobile">Como o Flames eTV aparece na sua tela inicial</string>
+    <string name="flames_clear_list">Limpar lista</string>
 </resources>

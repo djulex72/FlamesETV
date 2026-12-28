@@ -210,6 +210,11 @@ android {
         // en-rGB is an intentional partial regional override of the canonical en-US source; its
         // omitted keys fall back to values/ and must not make every default string a lint error.
         disable += "MissingTranslation"
+        // Croatian and Serbian translate the strings of :core from here, and with checkDependencies off
+        // lint does not see core's defaults: it would call each one a translation without an original.
+        disable += "ExtraTranslation"
+        // The same blind spot, reported under a second id for plurals.
+        disable += "MissingDefaultResource"
         // Reports are what a failed CI run is inspected from. Since AGP 9.3 the HTML/XML/text
         // reports are always generated, so there is nothing left to switch on here.
     }

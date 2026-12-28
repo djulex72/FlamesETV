@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Vælg en Flames eTV-sikkerhedskopifil (.own eller en ældre .json-fil), og tryk på Send. Den overføres til tv\'et — tag fjernbetjeningen, og vælg dér, hvad der skal gendannes.</string>
     <string name="companion_image_page_title">Flames eTV — Baggrundsbillede</string>
     <string name="companion_download_page_title">Flames eTV — Download sikkerhedskopi</string>
-    <string name="companion_download_description">Dit tv har klargjort en sikkerhedskopifil til Flames eTV. Tryk på knappen for at gemme den på denne enhed (owntv-backup.own). Opbevar den et sikkert sted — du kan gendanne fra den senere.</string>
+    <string name="companion_download_description">Dit tv har klargjort en sikkerhedskopifil til Flames eTV. Tryk på knappen for at gemme den på denne enhed (flames-backup.own). Opbevar den et sikkert sted — du kan gendanne fra den senere.</string>
     <string name="local_sync_browser_title">Flames eTV lokal synkronisering</string>
     <string name="local_sync_browser_body">Denne adresse er til Flames eTV-appen på din anden enhed. Åbn Lokal synkronisering der, og vælg denne enhed på listen.</string>
     <string name="setup_welcome_title">Velkommen til Flames eTV</string>
     <string name="setup_line_app_icon">Sådan vises Flames eTV på tv’ets startskærm</string>
     <string name="setup_line_app_icon_mobile">Sådan vises Flames eTV på din startskærm</string>
+    <string name="flames_clear_list">Ryd liste</string>
 </resources>

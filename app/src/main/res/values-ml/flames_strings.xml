@@ -70,4 +70,5 @@
     <string name="setup_welcome_title">Flames eTV-യിലേക്ക് സ്വാഗതം</string>
     <string name="setup_line_app_icon">ടിവിയുടെ ഹോം സ്ക്രീനിൽ Flames eTV എങ്ങനെ കാണപ്പെടുന്നു</string>
     <string name="setup_line_app_icon_mobile">നിങ്ങളുടെ ഹോം സ്ക്രീനിൽ Flames eTV എങ്ങനെ കാണപ്പെടുന്നു</string>
+    <string name="flames_clear_list">ലിസ്റ്റ് മായ്ക്കുക</string>
 </resources>

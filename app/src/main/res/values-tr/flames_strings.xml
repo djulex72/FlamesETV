@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Bir Flames eTV yedekleme dosyası (.own veya eski bir .json dosyası) seçip Gönder düğmesine basın. Dosya TV\'ye aktarılır — uzaktan kumandayı alın ve orada nelerin geri yükleneceğini seçin.</string>
     <string name="companion_image_page_title">Flames eTV — Arka plan görseli</string>
     <string name="companion_download_page_title">Flames eTV — Yedeklemeyi indir</string>
-    <string name="companion_download_description">TV\'niz bir Flames eTV yedekleme dosyası hazırladı. Bu cihaza (owntv-backup.own) kaydetmek için düğmeye dokunun. Dosyayı güvenli bir yerde saklayın — daha sonra bu dosyadan geri yükleme yapabilirsiniz.</string>
+    <string name="companion_download_description">TV\'niz bir Flames eTV yedekleme dosyası hazırladı. Bu cihaza (flames-backup.own) kaydetmek için düğmeye dokunun. Dosyayı güvenli bir yerde saklayın — daha sonra bu dosyadan geri yükleme yapabilirsiniz.</string>
     <string name="local_sync_browser_title">Flames eTV yerel eşitleme</string>
     <string name="local_sync_browser_body">Bu adres, diğer cihazınızdaki Flames eTV uygulaması içindir. Orada Yerel eşitlemeyi açın ve listeden bu cihazı seçin.</string>
     <string name="setup_welcome_title">Flames eTV’ye hoş geldiniz</string>
     <string name="setup_line_app_icon">Flames eTV’nin TV’nin ana ekranında nasıl göründüğü</string>
     <string name="setup_line_app_icon_mobile">Flames eTV’nin ana ekranınızda nasıl göründüğü</string>
+    <string name="flames_clear_list">Listeyi temizle</string>
 </resources>

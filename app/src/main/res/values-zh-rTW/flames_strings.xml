@@ -64,10 +64,11 @@
     <string name="companion_backup_description">選擇 Flames eTV 備份檔案（.own 或較舊的 .json）並按下「傳送」。檔案會傳輸至電視，請拿起遙控器並在電視上選擇要還原的內容。</string>
     <string name="companion_image_page_title">Flames eTV — 背景圖片</string>
     <string name="companion_download_page_title">Flames eTV — 下載備份</string>
-    <string name="companion_download_description">您的電視已準備好 Flames eTV 備份檔案。點選按鈕，將檔案儲存到此裝置（owntv-backup.own）。請妥善保管，之後可用它進行還原。</string>
+    <string name="companion_download_description">您的電視已準備好 Flames eTV 備份檔案。點選按鈕，將檔案儲存到此裝置（flames-backup.own）。請妥善保管，之後可用它進行還原。</string>
     <string name="local_sync_browser_title">Flames eTV 本機同步</string>
     <string name="local_sync_browser_body">此位址供你另一部裝置上的 Flames eTV 應用程式使用。請在那裡開啟「本機同步」，並從清單中選擇本機。</string>
     <string name="setup_welcome_title">歡迎使用 Flames eTV</string>
     <string name="setup_line_app_icon">Flames eTV 在電視主畫面上的樣子</string>
     <string name="setup_line_app_icon_mobile">Flames eTV 在主畫面上的樣子</string>
+    <string name="flames_clear_list">清除清單</string>
 </resources>

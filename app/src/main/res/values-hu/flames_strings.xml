@@ -64,10 +64,11 @@
     <string name="companion_backup_description">Válassz egy Flames eTV-mentésfájlt (.own, vagy egy régebbi .json fájlt), és nyomd meg a Küldés gombot. Átkerül a TV-re — vedd kézbe a távirányítót, és ott válaszd ki, mit állítson vissza.</string>
     <string name="companion_image_page_title">Flames eTV — Háttérkép</string>
     <string name="companion_download_page_title">Flames eTV — Mentés letöltése</string>
-    <string name="companion_download_description">A TV-d elkészített egy Flames eTV-mentésfájlt. Koppints a gombra, hogy elmentsd erre az eszközre (owntv-backup.own). Tartsd biztonságos helyen — később visszaállíthatod belőle az adataidat.</string>
+    <string name="companion_download_description">A TV-d elkészített egy Flames eTV-mentésfájlt. Koppints a gombra, hogy elmentsd erre az eszközre (flames-backup.own). Tartsd biztonságos helyen — később visszaállíthatod belőle az adataidat.</string>
     <string name="local_sync_browser_title">Flames eTV helyi szinkronizálás</string>
     <string name="local_sync_browser_body">Ez a cím a másik eszközén futó Flames eTV alkalmazásnak szól. Nyissa meg ott a Helyi szinkronizálást, és válassza ki ezt az eszközt a listából.</string>
     <string name="setup_welcome_title">Üdvözöl az Flames eTV</string>
     <string name="setup_line_app_icon">Így jelenik meg az Flames eTV a tévé kezdőképernyőjén</string>
     <string name="setup_line_app_icon_mobile">Így jelenik meg az Flames eTV a kezdőképernyődön</string>
+    <string name="flames_clear_list">Lista törlése</string>
 </resources>

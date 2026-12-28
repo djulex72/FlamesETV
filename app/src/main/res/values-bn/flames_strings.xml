@@ -64,10 +64,11 @@
     <string name="companion_backup_description">একটি Flames eTV ব্যাকআপ ফাইল (.own, অথবা পুরোনো .json) বেছে নিয়ে পাঠান চাপুন। এটি TV-তে পাঠানো হবে — রিমোট হাতে নিয়ে সেখানে কী পুনরুদ্ধার করবেন তা বেছে নিন।</string>
     <string name="companion_image_page_title">Flames eTV — পটভূমির ছবি</string>
     <string name="companion_download_page_title">Flames eTV — ব্যাকআপ ডাউনলোড করুন</string>
-    <string name="companion_download_description">আপনার টিভি একটি Flames eTV ব্যাকআপ ফাইল প্রস্তুত করেছে। এই ডিভাইসে এটি সংরক্ষণ করতে বোতামটি ট্যাপ করুন (owntv-backup.own)। এটি নিরাপদ কোনো জায়গায় রাখুন — পরে এটি থেকে পুনরুদ্ধার করতে পারবেন।</string>
+    <string name="companion_download_description">আপনার টিভি একটি Flames eTV ব্যাকআপ ফাইল প্রস্তুত করেছে। এই ডিভাইসে এটি সংরক্ষণ করতে বোতামটি ট্যাপ করুন (flames-backup.own)। এটি নিরাপদ কোনো জায়গায় রাখুন — পরে এটি থেকে পুনরুদ্ধার করতে পারবেন।</string>
     <string name="local_sync_browser_title">Flames eTV লোকাল সিঙ্ক</string>
     <string name="local_sync_browser_body">এই ঠিকানাটি আপনার অন্য ডিভাইসের Flames eTV অ্যাপের জন্য। সেখানে লোকাল সিঙ্ক খুলে তালিকা থেকে এই ডিভাইসটি বেছে নিন।</string>
     <string name="setup_welcome_title">Flames eTV-তে স্বাগতম</string>
     <string name="setup_line_app_icon">টিভির হোম স্ক্রিনে Flames eTV কেমন দেখায়</string>
     <string name="setup_line_app_icon_mobile">আপনার হোম স্ক্রিনে Flames eTV কেমন দেখায়</string>
+    <string name="flames_clear_list">তালিকা মুছুন</string>
 </resources>

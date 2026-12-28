@@ -62,10 +62,11 @@
     <string name="companion_backup_description">فایلێکی پاشەکەوتی Flames eTV هەڵبژێرە (.own، یان .jsonی کۆنتر) و ناردن دابگرە. دەگوازرێتەوە بۆ تیڤییەکە — ڕیمۆتەکە هەڵبگرە و لەوێ هەڵبژێرە چی بگەڕێنرێتەوە.</string>
     <string name="companion_image_page_title">Flames eTV — وێنەی پاشبنەما</string>
     <string name="companion_download_page_title">Flames eTV — داگرتنی پاشەکەوت</string>
-    <string name="companion_download_description">تیڤییەکەت فایلێکی پاشەکەوتی Flames eTVی ئامادە کردووە. دوگمەکە دابگرە بۆ پاشەکەوتکردنی لەسەر ئەم ئامێرە (owntv-backup.own). لە شوێنێکی پارێزراو بیهێڵەرەوە — دواتر دەتوانیت لێیەوە بیگەڕێنیتەوە.</string>
+    <string name="companion_download_description">تیڤییەکەت فایلێکی پاشەکەوتی Flames eTVی ئامادە کردووە. دوگمەکە دابگرە بۆ پاشەکەوتکردنی لەسەر ئەم ئامێرە (flames-backup.own). لە شوێنێکی پارێزراو بیهێڵەرەوە — دواتر دەتوانیت لێیەوە بیگەڕێنیتەوە.</string>
     <string name="local_sync_browser_title">هاوکاتکردنی ناوخۆیی Flames eTV</string>
     <string name="local_sync_browser_body">ئەم ناونیشانە بۆ ئەپی Flames eTVە لەسەر ئامێرە ترەکەت. لەوێ هاوکاتکردنی ناوخۆیی بکەرەوە و ئەم ئامێرە لە لیستەکە هەڵبژێرە.</string>
     <string name="setup_welcome_title">بەخێربێیت بۆ Flames eTV</string>
     <string name="setup_line_app_icon">Flames eTV چۆن لەسەر شاشەی سەرەکی تیڤییەکە دەردەکەوێت</string>
     <string name="setup_line_app_icon_mobile">Flames eTV چۆن لەسەر شاشەی سەرەکی ئامێرەکەت دەردەکەوێت</string>
+    <string name="flames_clear_list">سڕینەوەی لیست</string>
 </resources>

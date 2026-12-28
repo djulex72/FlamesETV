@@ -64,10 +64,11 @@
     <string name="companion_backup_description">اختر ملف نسخة احتياطية من Flames eTV (بامتداد .own أو ملف .json أقدم) واضغط على «إرسال». سيُنقل إلى التلفاز — أمسك جهاز التحكم عن بُعد واختر هناك ما تريد استعادته.</string>
     <string name="companion_image_page_title">Flames eTV — صورة الخلفية</string>
     <string name="companion_download_page_title">Flames eTV — تنزيل نسخة احتياطية</string>
-    <string name="companion_download_description">أعدّ تلفزيونك ملف نسخة احتياطية من Flames eTV. اضغط على الزر لحفظه على هذا الجهاز (owntv-backup.own). احتفظ به في مكان آمن — يمكنك الاستعادة منه لاحقًا.</string>
+    <string name="companion_download_description">أعدّ تلفزيونك ملف نسخة احتياطية من Flames eTV. اضغط على الزر لحفظه على هذا الجهاز (flames-backup.own). احتفظ به في مكان آمن — يمكنك الاستعادة منه لاحقًا.</string>
     <string name="local_sync_browser_title">المزامنة المحلية في Flames eTV</string>
     <string name="local_sync_browser_body">هذا العنوان مخصص لتطبيق Flames eTV على جهازك الآخر. افتح المزامنة المحلية هناك واختر هذا الجهاز من القائمة.</string>
     <string name="setup_welcome_title">مرحبًا بك في Flames eTV</string>
     <string name="setup_line_app_icon">طريقة ظهور Flames eTV على الشاشة الرئيسية للتلفاز</string>
     <string name="setup_line_app_icon_mobile">طريقة ظهور Flames eTV على شاشتك الرئيسية</string>
+    <string name="flames_clear_list">مسح القائمة</string>
 </resources>

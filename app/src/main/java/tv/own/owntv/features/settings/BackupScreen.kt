@@ -175,6 +175,8 @@ fun BackupScreen(
     ) {
         Text(stringResource(R.string.settings_backup_title), style = stageText(42, 800, (-1).mpxSp), color = StageColors.Text, maxLines = 1, overflow = TextOverflow.Ellipsis)
         val last = lastBackup
+        // Keyed on the state too: core stores the path just before the file gets its Flames name.
+        val lastPath = remember(last, state) { last?.path?.let(::currentBackupPath).orEmpty() }
         val cardShape = RoundedCornerShape(26.mpx)
         Row(
             Modifier
@@ -219,7 +221,7 @@ fun BackupScreen(
                             tv.own.owntv.ui.format.formatBestDateTime(context, "dMMMyyyy", last.at),
                             android.text.format.Formatter.formatShortFileSize(context, last.bytes),
                             if (last.encrypted) stringResource(R.string.more_pane_encrypted) else null,
-                            last.path.takeIf { it.isNotBlank() },
+                            lastPath.takeIf { it.isNotBlank() },
                         ).joinToString(sep),
                         style = stageText(17, 500), color = StageColors.Muted, maxLines = 2, overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.padding(top = 4.mpx),

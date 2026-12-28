@@ -2293,6 +2293,22 @@ class LiveViewModel(
         }
     }
 
+    /**
+     * Empties the player's "Recently watched" list: the profile's whole live history, through the same
+     * writer Settings uses. The channel on screen is written straight back, because it is being watched
+     * right now and "resume last channel" reads the newest row.
+     */
+    fun clearRecentChannels() {
+        historyJob?.cancel()
+        val playing = _previewChannel.value
+        viewModelScope.launch {
+            val pid = currentProfileId() ?: return@launch
+            userDataWriter.clearHistory(pid, MediaType.LIVE)
+            if (playing != null) recordLiveHistory(playing, immediate = true)
+            else runCatching { launcherIntegrationRepository.refreshRecentLive(pid) }
+        }
+    }
+
     fun removeFromHistory(channelId: Long) {
         viewModelScope.launch {
             val pid = currentProfileId() ?: return@launch
